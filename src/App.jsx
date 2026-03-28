@@ -1,15 +1,16 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import heroImg from './assets/hero.png'
-import './App.css'
+import React from 'react';
+import GridBackground from './components/GridBackground';
 
 function App() {
   return (
-    <h1 className="text-3xl font-bold underline text-blue-600">
-      Hello Alvyn, Tailwind fonctionne !
-    </h1>
-  )
+    <div className="app-container">
+      <GridBackground />
+      
+      <main style={{ position: 'relative', zIndex: 1, padding: '50px', color: '#333' }}>
+        
+      </main>
+    </div>
+  );
 }
 
-export default App
+export default App;
